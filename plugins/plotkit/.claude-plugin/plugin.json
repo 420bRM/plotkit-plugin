@@ -1,0 +1,17 @@
+{
+  "name": "plotkit",
+  "version": "1.0.0",
+  "description": "Batch-plot drawing folders to PDF, bind, combine and split PDFs with Plotkit on this Windows PC (needs Plotkit installed; plotting needs AutoCAD). 이 Windows PC의 Plotkit으로 도면 폴더 PDF 출력 · 바인딩 · PDF 묶기 · 나누기.",
+  "author": {
+    "name": "Plotkit",
+    "url": "https://plotkit.co"
+  },
+  "homepage": "https://plotkit.co/en",
+  "keywords": [
+    "pdf",
+    "plot",
+    "cad",
+    "drawings",
+    "batch"
+  ]
+}

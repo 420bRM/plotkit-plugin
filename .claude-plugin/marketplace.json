@@ -1,0 +1,12 @@
+{
+  "name": "plotkit",
+  "owner": { "name": "Plotkit", "url": "https://plotkit.co" },
+  "description": "Plotkit for Claude Code and Cowork: batch-plot drawing folders to PDF, bind, combine and split PDFs on your own Windows PC.",
+  "plugins": [
+    {
+      "name": "plotkit",
+      "source": "./plugins/plotkit",
+      "description": "Plotkit MCP tools (plotkit-cli on this Windows PC) and the confirm-before-run skill."
+    }
+  ]
+}

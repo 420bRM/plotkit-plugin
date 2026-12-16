@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "plotkit": {
+      "command": "plotkit-cli",
+      "args": ["mcp"],
+      "timeout": 14400000
+    }
+  }
+}
