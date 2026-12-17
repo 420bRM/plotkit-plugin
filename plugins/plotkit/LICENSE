@@ -1,0 +1,30 @@
+Plotkit plugin license (LicenseRef-Plotkit)
+Copyright (c) 2026 Plotkit. All rights reserved.
+
+1. The files in this plugin (manifests, MCP settings, skill text and icon) are
+   owned by Plotkit. They are not open source.
+2. You may install and use them, and you may copy and redistribute them
+   unmodified, including this license file. You may not modify them or
+   redistribute modified copies.
+3. The plugin only connects an AI assistant to the Plotkit program installed on
+   your own Windows PC. The Plotkit program itself is not part of this plugin
+   and is governed by its End User License Agreement (EULA.txt in the install
+   folder) and the Terms of Service at https://plotkit.co/en/terms.
+4. The files are provided "as is", without warranty of any kind, to the extent
+   permitted by law.
+
+------------------------------------------------------------
+
+Plotkit 플러그인 라이선스 (LicenseRef-Plotkit)
+Copyright (c) 2026 Plotkit. All rights reserved.
+
+1. 이 플러그인의 파일(매니페스트, MCP 설정, 스킬 글, 아이콘)은 Plotkit 소유이며
+   오픈소스가 아닙니다.
+2. 설치해 쓸 수 있고, 이 라이선스 파일을 포함해 고치지 않은 채로 복사 · 재배포할
+   수 있습니다. 고치거나 고친 사본을 재배포할 수는 없습니다.
+3. 이 플러그인은 AI 도우미를 사용자 PC에 설치된 Plotkit 프로그램에 연결할
+   뿐입니다. Plotkit 프로그램은 이 플러그인에 들어 있지 않으며, 설치 폴더의
+   최종 사용자 라이선스(EULA.txt)와 이용약관(https://plotkit.kr/ko/terms)을
+   따릅니다.
+4. 법이 허용하는 한도에서 이 파일들은 어떤 보증도 없이 "있는 그대로"
+   제공됩니다.
